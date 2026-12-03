@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "弧玖",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-14:30, 18:00-21:30",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "12:00-14:30, 18:00-21:30",
+      "水曜日の営業時間": "12:00-14:30, 18:00-21:30",
+      "木曜日の営業時間": "12:00-14:30, 18:00-21:30",
+      "金曜日の営業時間": "12:00-14:30, 18:00-21:30",
+      "土曜日の営業時間": "12:00-14:30, 18:00-21:30"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=10713589045119662961"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=10713589045119662961",
+    "https://www.kokyu-kyoto.com/",
+    "https://www.tablecheck.com/ja/kokyu-kyoto/reserve/message"
+  ],
+  "photoSource": {
+    "folder": "1lYE5RcCO91ktYjTHeqzsD1bILfPfU2gv",
+    "hero": {
+      "driveId": "1h6BYLXHGtE8CgQYBXt8gXGq0a8-Glf0f",
+      "title": "IMG_3723.PNG",
+      "width": 1179,
+      "height": 737
+    },
+    "detail": {
+      "driveId": "1SKeOdf9-ZpfknXD85xIW9kwby865lJj6",
+      "title": "IMG_3721.PNG",
+      "width": 1179,
+      "height": 1032
+    }
+  },
+  "omissions": [
+    "公式ページの2021年献立例を現行の具体商品として転載しない。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
